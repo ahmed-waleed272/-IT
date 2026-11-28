@@ -4151,58 +4151,6 @@
         summaryEn: "Fundamental digital logic: binary addition, subtraction with Two's Complement, truth tables, and primary logic gates (AND, OR, NOT, XOR, NAND, NOR).",
         topicsEn: ["Binary Addition Rules, Sum Bits, and Carry Generation","Signed Number Representation: Sign-Magnitude, One's & Two's Complement","Fundamental Logic Gates: AND, OR, and Inverter NOT","Derived Universal Logic Gates: NAND, NOR, and Exclusive-OR (XOR)","Truth Table Construction & Digital Circuit Analysis"],
         sheetQuestionsEn: ["Binary addition rules: 1 + 1 = 0 with Carry 1","How to compute Two's Complement (Invert all bits + 1)","Determine truth table outputs for AND, OR, and XOR gates"]
-      },
-      {
-        num: 5,
-        id: 'lec5',
-        title: 'شبكات الحاسب وبروتوكول الإنترنت والـ IP',
-        en: 'Computer Networking & IP Addressing',
-        badge: 'المحاضرة 5: الشبكات والاتصالات',
-        color: '#06b6d4',
-        status: 'متاح للمطالعة',
-        isCurrent: false,
-        summary: 'يربط مفاهيم الأنظمة العددية بالشبكات: أنواع الشبكات (LAN, WAN)، بطاقة الشبكة (NIC)، عناوين IPv4 المكونة من 32 بت مقسمة لـ 4 أجزاء ثمانية، وعناوين IPv6 بالسادس عشر (128 بت)، وتقسيم الشبكات (Subnetting).',
-        topics: [
-          'مفهوم الشبكة ومكوناتها: الراوتر، السويتش، وبطاقة الشبكة (NIC)',
-          'أنواع الشبكات حسب النطاق الجغرافي: LAN, WAN, WLAN, MAN',
-          'عناوين IPv4: 32 بت مقسمة لـ 4 خانات عشرية (Dotted Decimal) والربط مع الثنائي',
-          'عناوين IPv6: 128 بت ممثلة بالنظام السادس عشر',
-          'قناع الشبكة (Subnet Mask) وعزل عنوان الشبكة عن عنوان الجهاز'
-        ],
-        sheetQuestions: [
-          'كم عدد البتات في عنوان IPv4؟ (32 بت)',
-          'كم عدد البتات في عنوان IPv6؟ (128 بت بالنظام السادس عشر)',
-          'تحويل خانات الـ IP بين العشري والثنائي'
-        ],
-        summaryEn: "Bridges number systems with computer networks: LAN/WAN topologies, Network Interface Cards (NIC), 32-bit IPv4 addresses in Dotted Decimal, 128-bit IPv6 in Hexadecimal, and Subnetting.",
-        topicsEn: ["Network Architectures & Topologies: LAN, WAN, WLAN, Routers & Switches","IPv4 Addressing: 32 bits divided into 4 Octets in Dotted Decimal format","IPv6 Addressing: 128 bits represented in Hexadecimal notation","Subnet Masks, Network ID vs Host ID Isolation, and CIDR Notation"],
-        sheetQuestionsEn: ["How many total bits in an IPv4 address? (32 bits = 4 bytes)","How many total bits in an IPv6 address? (128 bits in Hexadecimal)","Convert decimal IP octets between decimal and 8-bit binary"]
-      },
-      {
-        num: 6,
-        id: 'lec6',
-        title: 'أنظمة التشغيل والصيانة والأمان السيبراني',
-        en: 'Operating Systems, Maintenance & Cybersecurity',
-        badge: 'المحاضرة 6: الصيانة والأمان',
-        color: '#ec4899',
-        status: 'متاح للمطالعة',
-        isCurrent: false,
-        summary: 'يشرح دور نظام التشغيل (OS) كوسيط بين المستخدم والعتاد، إدارة الذاكرة والملفات، إجراءات السلامة المهنية والصيانة الوقائية واستكشاف الأعطال (Troubleshooting)، ومبادئ أمان البيانات وحمايتها.',
-        topics: [
-          'وظائف نظام التشغيل وإدارة العمليات والذاكرة والملفات',
-          'المقارنة بين أنظمة التشغيل: Windows, Linux, macOS',
-          'إجراءات السلامة المهنية وحماية المكونات من الكهرباء الساكنة (ESD)',
-          'خطوات استكشاف الأعطال وإصلاحها (Troubleshooting Process)',
-          'أساسيات الأمان السيبراني وحماية كلمات المرور والنسخ الاحتياطي'
-        ],
-        sheetQuestions: [
-          'ما هو دور نظام التشغيل (OS) في الحاسوب؟',
-          'كيف تحمي المكونات الإلكترونية من تفريغ الشحنات الساكنة (ESD)؟',
-          'الخطوات الست المعتمدة لاستكشاف أعطال الحاسوب'
-        ],
-        summaryEn: "The Operating System as a hardware-software mediator, process and memory management, ESD safety precautions, preventive maintenance, troubleshooting methodologies, and cybersecurity foundations.",
-        topicsEn: ["Operating System Core Functions: Process, Memory, & File System Management","Comparative OS Architecture: Windows, Linux, and macOS","Electrostatic Discharge (ESD) Protection & Hardware Safety Procedures","The 6-Step Standardized Troubleshooting Framework","Cybersecurity Essentials, Access Control, and Data Backup Strategies"],
-        sheetQuestionsEn: ["What is the primary role of the Operating System in modern computing?","How to safeguard electronic components against electrostatic discharge (ESD)?","Identify the 6 standardized steps of computer troubleshooting"]
       }
     ];
 
@@ -9660,7 +9608,43 @@
     "type": "أمر واجهة",
     "def": "انتقاء الإجابة الصحيحة من بين الخيارات.",
     "example": "Choose correct option"
-  }
+  },
+  "cache": {"ar":"ذاكرة التخزين المؤقت السريعة","ph":"/kæʃ/","pos":"noun","def":"ذاكرة صغيرة وفائقة السرعة داخل المعالج أو قريبة منه تحتفظ بالبيانات الأكثر استخداماً لتسريع الوصول.","ex":"A processor's performance is determined by its architecture, core count, thread count, clock frequency (GHz), and cache size."},
+  "kernel": {"ar":"نواة النظام","ph":"/ˈkɜːnl/","pos":"noun","def":"الجزء الأساسي في نظام التشغيل الذي يدير المعالج والذاكرة والأجهزة.","ex":"Android is a mobile operating system based on a modified version of the Linux kernel."},
+  "core": {"ar":"نواة المعالج","ph":"/kɔː/","pos":"noun","def":"وحدة معالجة مستقلة داخل المعالج تنفذ التعليمات، وزيادة عدد الأنوية تسمح بتنفيذ مهام أكثر في نفس الوقت.","ex":"A processor's performance is determined by its architecture, core count, thread count, clock frequency (GHz), and cache size."},
+  "clock": {"ar":"ساعة المعالج (التردد)","ph":"/klɒk/","pos":"noun","def":"نبضات منتظمة تحدد سرعة تنفيذ المعالج للعمليات، وتُقاس بالجيجاهرتز (GHz).","ex":"A processor's performance is determined by its architecture, core count, thread count, clock frequency (GHz), and cache size."},
+  "vram": {"ar":"ذاكرة كرت الشاشة","ph":"/ˈviː ræm/","pos":"noun","def":"ذاكرة مخصصة لمعالج الرسوميات (GPU) تخزن الصور والنسيج أثناء المعالجة.","ex":"Which type of GPU has dedicated graphics memory (VRAM)?"},
+  "nvme": {"ar":"قرص NVMe السريع","ph":"/ˌen viː em ˈiː/","pos":"noun","def":"نوع من أقراص SSD يتصل بسرعة عالية جداً ويتفوق في السرعة على أقراص SATA.","ex":"16 GB of RAM allows running modern IDEs, Docker, and Virtual Machines smoothly, paired with a fast 512GB-1TB NVMe SSD."},
+  "ascii": {"ar":"كود أسكي","ph":"/ˈæski/","pos":"noun","def":"كود شائع لتمثيل الحروف والأرقام والرموز بأرقام ثنائية داخل الحاسوب.","ex":"ASCII (American Standard Code for Information Interchange) is the most widely used alphanumeric code."},
+  "linux": {"ar":"لينكس","ph":"/ˈlɪnəks/","pos":"noun","def":"نظام تشغيل مفتوح المصدر يعتمد عليه أندرويد وكثير من الخوادم.","ex":"Linux is an operating system (software), while Motherboard, Keyboard, and SSD are physical hardware devices."},
+  "windows": {"ar":"ويندوز","ph":"/ˈwɪndəʊz/","pos":"noun","def":"نظام تشغيل من مايكروسوفت للحواسيب الشخصية.","ex":"RAM is a physical memory module with silicone chips, whereas Windows, Word, and Chrome are software."},
+  "android": {"ar":"أندرويد","ph":"/ˈændrɔɪd/","pos":"noun","def":"نظام تشغيل للهواتف المحمولة مبني على نواة لينكس.","ex":"Android is a mobile operating system based on a modified version of the Linux kernel."},
+  "python": {"ar":"بايثون","ph":"/ˈpaɪθɒn/","pos":"noun","def":"لغة برمجة عالية المستوى تُنفذ بالمفسر سطراً بسطر.","ex":"An interpreter reads and executes source code line-by-line in real-time (e.g., Python, JavaScript)."},
+  "java": {"ar":"جافا","ph":"/ˈdʒɑːvə/","pos":"noun","def":"لغة برمجة عالية المستوى مستخدمة في تطبيقات كثيرة.","ex":"Programming languages (Python, C++, Java) serve as the communication medium between humans and computers."},
+  "gigo": {"ar":"القمامة داخل قمامة خارج","ph":"/ˈɡaɪɡəʊ/","pos":"noun","def":"مبدأ يعني أن المدخلات الخاطئة تعطي مخرجات خاطئة لأن الحاسوب ينفذ ما يُعطى له فقط.","ex":"GIGO (Garbage In, Garbage Out) emphasizes that computers compute strictly what is provided; incorrect inputs produce incorrect outputs."},
+  "ipos": {"ar":"دورة الإدخال والمعالجة والتخزين والإخراج","ph":"/ˈaɪpɒs/","pos":"noun","def":"الدورة الأساسية لعمل الحاسوب: Input ثم Process ثم Storage ثم Output.","ex":"The IPOS cycle: Input (raw data) → Process (CPU computation) → Storage (saving data) → Output (presenting results)."},
+  "utility": {"ar":"برامج الخدمات المساعدة","ph":"/juːˈtɪləti ˈsɒftweə/","pos":"noun","def":"برامج تساعد في إدارة موارد الحاسوب وصيانتها وحمايتها مثل مضاد الفيروسات وتنظيف القرص والضغط.","ex":"Utility software helps manage, maintain, tune, and protect computer resources (antivirus, disk cleanup, defragmenters, compression)."},
+  "antivirus": {"ar":"مضاد الفيروسات","ph":"/ˌæntiˈvaɪrəs/","pos":"noun","def":"برنامج يكتشف البرمجيات الضارة ويحمي الحاسوب منها.","ex":"Utility software helps manage, maintain, tune, and protect computer resources (antivirus, disk cleanup, defragmenters, compression)."},
+  "compression": {"ar":"الضغط","ph":"/kəmˈpreʃn/","pos":"noun","def":"تقليل حجم الملفات لتوفير مساحة التخزين أو تسريع النقل.","ex":"Utility software helps manage, maintain, tune, and protect computer resources (antivirus, disk cleanup, defragmenters, compression)."},
+  "assembly": {"ar":"لغة التجميع","ph":"/əˈsembli ˈlæŋɡwɪdʒ/","pos":"noun","def":"لغة منخفضة المستوى تستخدم رموزاً مختصرة مثل MOV وADD يترجمها المجمّع (Assembler) إلى لغة الآلة.","ex":"An assembler translates mnemonic assembly language assembly instructions (e.g., MOV, ADD) into raw binary machine code."},
+  "high-level": {"ar":"عالي المستوى","ph":"/ˌhaɪ ˈlevl/","pos":"adjective","def":"لغات أو برامج قريبة من لغة الإنسان وبعيدة عن تفاصيل العتاد.","ex":"The OS stands between human users, high-level application software, and low-level physical hardware."},
+  "low-level": {"ar":"منخفض المستوى","ph":"/ˌləʊ ˈlevl/","pos":"adjective","def":"قريب من العتاد ولغة الآلة وبعيد عن لغة الإنسان.","ex":"The OS stands between human users, high-level application software, and low-level physical hardware."},
+  "translator": {"ar":"المترجم (مترجم لغات البرمجة)","ph":"/trænzˈleɪtə/","pos":"noun","def":"برنامج يحوّل كود لغة البرمجة إلى لغة الآلة، ومنه Compiler وInterpreter وAssembler.","ex":"Why are programming language translators needed?"},
+  "variable": {"ar":"متغير","ph":"/ˈveəriəbl/","pos":"noun","def":"اسم يحجز مكاناً في الذاكرة لتخزين قيمة يمكن أن تتغير أثناء تنفيذ البرنامج.","ex":"Variable Swapping & Arithmetic Trace What will be the output of the program (the printed values of A and B) after all the steps are executed?"},
+  "loop": {"ar":"حلقة تكرارية","ph":"/luːp/","pos":"noun","def":"تركيب في الخوارزمية يكرر مجموعة خطوات حتى يتحقق شرط معين.","ex":"Taylor Series Approximation Loop If the input is N = 1, what will be the final output printed by the program?"},
+  "sequence": {"ar":"التسلسل","ph":"/ˈsiːkwəns/","pos":"noun","def":"تنفيذ الخطوات واحدة بعد الأخرى بالترتيب.","ex":"Which sequence best represents how a computer works?"},
+  "partition": {"ar":"تقسيم","ph":"/pɑːˈtɪʃn/","pos":"verb","def":"تقسيم السلسلة الثنائية إلى مجموعات متساوية، مثل 3 بتات للثماني أو 4 بتات للسادس عشر.","ex":"Triplet Grouping: Partition binary string into 3-bit groups from right to left."},
+  "cloud": {"ar":"الحوسبة السحابية","ph":"/klaʊd kəmˈpjuːtɪŋ/","pos":"noun","def":"تقديم خدمات التخزين والمعالجة عبر الإنترنت بدلاً من الجهاز المحلي.","ex":"Civil Engineering is an engineering field focused on physical structures, whereas Cybersecurity, Cloud Computing, and Data Science are core areas of IT."},
+  "database": {"ar":"قاعدة بيانات","ph":"/ˈdeɪtəbeɪs/","pos":"noun","def":"مجموعة منظمة من البيانات يمكن تخزينها والبحث فيها وتحديثها بسهولة.","ex":"Information Technology (IT) encompasses the complete ecosystem: computer systems, software, networking, databases, and digital tools."},
+  "server": {"ar":"خادم","ph":"/ˈsɜːvə/","pos":"noun","def":"حاسوب يقدم خدمات أو بيانات لأجهزة أخرى عبر الشبكة.","ex":"The banking application that processes transactions and communicates with bank servers is Software."},
+  "embedded": {"ar":"مدمج","ph":"/ɪmˈbedɪd/","pos":"adjective","def":"نظام أو برنامج مدمج داخل جهاز متخصص ليؤدي وظيفة محددة.","ex":"An embedded operating system is a dedicated, compact OS embedded into specialized hardware appliances and IoT devices."},
+  "real-time": {"ar":"في الوقت الحقيقي","ph":"/ˌriːəl ˈtaɪm/","pos":"adjective","def":"يحدث أو يُنفَّذ فوراً أثناء التشغيل دون تأخير ملحوظ.","ex":"An interpreter reads and executes source code line-by-line in real-time (e.g., Python, JavaScript)."},
+  "booting": {"ar":"إقلاع النظام","ph":"/ˈbuːtɪŋ/","pos":"noun","def":"عملية بدء تشغيل الحاسوب وتحميل نظام التشغيل في الذاكرة.","ex":"Solid State Drives deliver near-instant seek times, high IOPS, silent operation, and dramatic speedups in booting and app loading."},
+  "permission": {"ar":"صلاحية","ph":"/pəˈmɪʃn/","pos":"noun","def":"إذن يحدد ما يمكن للمستخدم أو البرنامج فعله بملف أو مورد.","ex":"File management organizes data into structured hierarchies of directories, manages file names, paths, permissions, and metadata."},
+  "platter": {"ar":"القرص المغناطيسي الدوار","ph":"/ˈplætə/","pos":"noun","def":"أسطوانة معدنية داخل HDD تُسجَّل عليها البيانات مغناطيسياً وتقرؤها رؤوس ميكانيكية.","ex":"HDDs record magnetic patterns onto spinning metal platters read by mechanical heads."},
+  "throughput": {"ar":"الإنتاجية الفعلية","ph":"/ˈθruːpʊt/","pos":"noun","def":"كمية العمل أو البيانات التي ينجزها النظام فعلياً في وحدة زمن.","ex":"Instructions Per Cycle (IPC), microarchitecture efficiency, cache memory, core counts, and thermal envelopes heavily alter actual throughput beyond raw GHz."},
+  "rendering": {"ar":"التصيير (رسم المشاهد)","ph":"/ˈrendərɪŋ/","pos":"noun","def":"توليد الصور أو المشاهد ثلاثية الأبعاد بالحاسوب، وهو عمل يناسب معالج الرسوميات.","ex":"The Graphics Processing Unit (GPU) features thousands of cores optimized for parallel computation (3D rendering, video encoding, AI/ML models)."},
+  "parallel": {"ar":"متوازٍ","ph":"/ˈpærəlel/","pos":"adjective","def":"تنفيذ عدة عمليات في نفس الوقت، وهو ما تتميز به أنوية GPU.","ex":"Which component is designed especially for graphics and parallel workloads?"}
 };
 
     // ==========================================================================
@@ -10203,7 +10187,11 @@
         const p = card.querySelector('p');
         if (badge) badge.textContent = isEn ? copy.badgeEn : copy.badgeAr;
         if (h3) h3.textContent = isEn ? copy.titleEn : copy.titleAr;
-        if (p) p.textContent = isEn ? copy.descEn : copy.descAr;
+        if (p) {
+          const dtxt = isEn ? copy.descEn : copy.descAr;
+          const esc = dtxt.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+          p.innerHTML = esc.replace(/^(\d+\s+(?:progressive challenges|fast-paced questions|model questions|questions|سؤالاً|أسئلة سريعة|تحدياً متدرجاً))/, '<strong>$1</strong>');
+        }
         if (btn) btn.textContent = isEn ? copy.btnEn : copy.btnAr;
         const tagEls = card.querySelectorAll('.tag');
         const tagList = isEn ? copy.tagsEn : copy.tagsAr;
